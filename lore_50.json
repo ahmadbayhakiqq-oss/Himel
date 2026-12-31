@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "lore_001",
+    "number": 1,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Gerbang Lantern Oakhaven",
+    "unlocked": true,
+    "unlock_prev": null,
+    "favored_job": "warrior",
+    "summary": "Catatan #1 di Oakhaven / Kota Awal: rahasia gerbang lantern oakhaven memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Gerbang Lantern Oakhaven. Jejak athletics mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +5 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 14,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #01",
+    "next_unlock": "lore_002"
+  },
+  {
+    "id": "lore_002",
+    "number": 2,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Dewan Tiga Bendera",
+    "unlocked": false,
+    "unlock_prev": "lore_001",
+    "favored_job": "archer",
+    "summary": "Catatan #2 di Oakhaven / Kota Awal: rahasia dewan tiga bendera memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Dewan Tiga Bendera. Jejak perception mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +10 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 14,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #02",
+    "next_unlock": "lore_003"
+  },
+  {
+    "id": "lore_003",
+    "number": 3,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Tavern Tong Kosong",
+    "unlocked": false,
+    "unlock_prev": "lore_002",
+    "favored_job": "mage",
+    "summary": "Catatan #3 di Oakhaven / Kota Awal: rahasia tavern tong kosong memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Tavern Tong Kosong. Jejak stealth mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +15 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 14,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #03",
+    "next_unlock": "lore_004"
+  },
+  {
+    "id": "lore_004",
+    "number": 4,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Arsip Guild Penjejak",
+    "unlocked": false,
+    "unlock_prev": "lore_003",
+    "favored_job": "priest",
+    "summary": "Catatan #4 di Oakhaven / Kota Awal: rahasia arsip guild penjejak memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Arsip Guild Penjejak. Jejak arcana mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +20 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 14,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #04",
+    "next_unlock": "lore_005"
+  },
+  {
+    "id": "lore_005",
+    "number": 5,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Kuil Cahaya Abu",
+    "unlocked": false,
+    "unlock_prev": "lore_004",
+    "favored_job": "warrior",
+    "summary": "Catatan #5 di Oakhaven / Kota Awal: rahasia kuil cahaya abu memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kuil Cahaya Abu. Jejak investigation mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +25 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 14,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Relik #05",
+    "next_unlock": "lore_006"
+  },
+  {
+    "id": "lore_006",
+    "number": 6,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Pasar Bayangan Bawah Tanah",
+    "unlocked": false,
+    "unlock_prev": "lore_005",
+    "favored_job": "archer",
+    "summary": "Catatan #6 di Oakhaven / Kota Awal: rahasia pasar bayangan bawah tanah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Pasar Bayangan Bawah Tanah. Jejak religion mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +30 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 16,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #06",
+    "next_unlock": "lore_007"
+  },
+  {
+    "id": "lore_007",
+    "number": 7,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Menara Jam Karatan",
+    "unlocked": false,
+    "unlock_prev": "lore_006",
+    "favored_job": "mage",
+    "summary": "Catatan #7 di Oakhaven / Kota Awal: rahasia menara jam karatan memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Menara Jam Karatan. Jejak persuasion mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 10,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +35 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 16,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #07",
+    "next_unlock": "lore_008"
+  },
+  {
+    "id": "lore_008",
+    "number": 8,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Papan Kontrak Darah",
+    "unlocked": false,
+    "unlock_prev": "lore_007",
+    "favored_job": "priest",
+    "summary": "Catatan #8 di Oakhaven / Kota Awal: rahasia papan kontrak darah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Papan Kontrak Darah. Jejak athletics mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +40 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 16,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #08",
+    "next_unlock": "lore_009"
+  },
+  {
+    "id": "lore_009",
+    "number": 9,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Sumpah Penjaga Lembah",
+    "unlocked": false,
+    "unlock_prev": "lore_008",
+    "favored_job": "warrior",
+    "summary": "Catatan #9 di Oakhaven / Kota Awal: rahasia sumpah penjaga lembah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Sumpah Penjaga Lembah. Jejak perception mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +45 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 16,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #09",
+    "next_unlock": "lore_010"
+  },
+  {
+    "id": "lore_010",
+    "number": 10,
+    "act": 1,
+    "category": "hub_faction",
+    "region": "Oakhaven / Kota Awal",
+    "title": "Kafilah Garam Terakhir",
+    "unlocked": false,
+    "unlock_prev": "lore_009",
+    "favored_job": "archer",
+    "summary": "Catatan #10 di Oakhaven / Kota Awal: rahasia kafilah garam terakhir memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kafilah Garam Terakhir. Jejak stealth mengarah pada ancaman Goblin Scout di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +50 gold.",
+      "fail_text": "Gagal! Jebakan oakhaven / kota awal memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Goblin Scout",
+      "hp": 16,
+      "ac": 12,
+      "atk": 3,
+      "dmg": "1d6+1",
+      "xp": 25
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Relik #10",
+    "next_unlock": "lore_011"
+  },
+  {
+    "id": "lore_011",
+    "number": 11,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Kanopi Bisik Kuno",
+    "unlocked": false,
+    "unlock_prev": "lore_010",
+    "favored_job": "mage",
+    "summary": "Catatan #11 di Hutan Whispering: rahasia kanopi bisik kuno memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kanopi Bisik Kuno. Jejak arcana mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +55 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 24,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #11",
+    "next_unlock": "lore_012"
+  },
+  {
+    "id": "lore_012",
+    "number": 12,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Jalur Jamur Fosfor",
+    "unlocked": false,
+    "unlock_prev": "lore_011",
+    "favored_job": "priest",
+    "summary": "Catatan #12 di Hutan Whispering: rahasia jalur jamur fosfor memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Jalur Jamur Fosfor. Jejak investigation mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +60 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 24,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #12",
+    "next_unlock": "lore_013"
+  },
+  {
+    "id": "lore_013",
+    "number": 13,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Jembatan Tulang Rusa",
+    "unlocked": false,
+    "unlock_prev": "lore_012",
+    "favored_job": "warrior",
+    "summary": "Catatan #13 di Hutan Whispering: rahasia jembatan tulang rusa memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Jembatan Tulang Rusa. Jejak religion mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +65 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 24,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #13",
+    "next_unlock": "lore_014"
+  },
+  {
+    "id": "lore_014",
+    "number": 14,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Sumur Air Mata Hutan",
+    "unlocked": false,
+    "unlock_prev": "lore_013",
+    "favored_job": "archer",
+    "summary": "Catatan #14 di Hutan Whispering: rahasia sumur air mata hutan memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Sumur Air Mata Hutan. Jejak persuasion mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 11,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +70 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 24,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #14",
+    "next_unlock": "lore_015"
+  },
+  {
+    "id": "lore_015",
+    "number": 15,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Sarang Treant Tidur",
+    "unlocked": false,
+    "unlock_prev": "lore_014",
+    "favored_job": "mage",
+    "summary": "Catatan #15 di Hutan Whispering: rahasia sarang treant tidur memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Sarang Treant Tidur. Jejak athletics mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +75 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 24,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Relik #15",
+    "next_unlock": "lore_016"
+  },
+  {
+    "id": "lore_016",
+    "number": 16,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Kabut Pemanggil Nama",
+    "unlocked": false,
+    "unlock_prev": "lore_015",
+    "favored_job": "priest",
+    "summary": "Catatan #16 di Hutan Whispering: rahasia kabut pemanggil nama memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kabut Pemanggil Nama. Jejak perception mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +80 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 26,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #16",
+    "next_unlock": "lore_017"
+  },
+  {
+    "id": "lore_017",
+    "number": 17,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Tugu Batas Druidic",
+    "unlocked": false,
+    "unlock_prev": "lore_016",
+    "favored_job": "warrior",
+    "summary": "Catatan #17 di Hutan Whispering: rahasia tugu batas druidic memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Tugu Batas Druidic. Jejak stealth mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +85 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 26,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #17",
+    "next_unlock": "lore_018"
+  },
+  {
+    "id": "lore_018",
+    "number": 18,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Lembah Rusa Perak",
+    "unlocked": false,
+    "unlock_prev": "lore_017",
+    "favored_job": "archer",
+    "summary": "Catatan #18 di Hutan Whispering: rahasia lembah rusa perak memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Lembah Rusa Perak. Jejak arcana mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +90 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 26,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #18",
+    "next_unlock": "lore_019"
+  },
+  {
+    "id": "lore_019",
+    "number": 19,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Pohon Gantung Penjara",
+    "unlocked": false,
+    "unlock_prev": "lore_018",
+    "favored_job": "mage",
+    "summary": "Catatan #19 di Hutan Whispering: rahasia pohon gantung penjara memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Pohon Gantung Penjara. Jejak investigation mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +95 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 26,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #19",
+    "next_unlock": "lore_020"
+  },
+  {
+    "id": "lore_020",
+    "number": 20,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Altar Lumut Hitam",
+    "unlocked": false,
+    "unlock_prev": "lore_019",
+    "favored_job": "priest",
+    "summary": "Catatan #20 di Hutan Whispering: rahasia altar lumut hitam memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Altar Lumut Hitam. Jejak religion mengarah pada ancaman Salt Wraith di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +100 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Salt Wraith",
+      "hp": 26,
+      "ac": 13,
+      "atk": 4,
+      "dmg": "1d8+1",
+      "xp": 40
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Relik #20",
+    "next_unlock": "lore_021"
+  },
+  {
+    "id": "lore_021",
+    "number": 21,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Jejak Serigala Besi",
+    "unlocked": false,
+    "unlock_prev": "lore_020",
+    "favored_job": "warrior",
+    "summary": "Catatan #21 di Hutan Whispering: rahasia jejak serigala besi memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Jejak Serigala Besi. Jejak persuasion mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 12,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +105 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 34,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #21",
+    "next_unlock": "lore_022"
+  },
+  {
+    "id": "lore_022",
+    "number": 22,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Rawa Cermin Langit",
+    "unlocked": false,
+    "unlock_prev": "lore_021",
+    "favored_job": "archer",
+    "summary": "Catatan #22 di Hutan Whispering: rahasia rawa cermin langit memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Rawa Cermin Langit. Jejak athletics mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +110 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 34,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #22",
+    "next_unlock": "lore_023"
+  },
+  {
+    "id": "lore_023",
+    "number": 23,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Gua Angin Berduri",
+    "unlocked": false,
+    "unlock_prev": "lore_022",
+    "favored_job": "mage",
+    "summary": "Catatan #23 di Hutan Whispering: rahasia gua angin berduri memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Gua Angin Berduri. Jejak perception mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +115 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 34,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #23",
+    "next_unlock": "lore_024"
+  },
+  {
+    "id": "lore_024",
+    "number": 24,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Puncak Pinus Retak",
+    "unlocked": false,
+    "unlock_prev": "lore_023",
+    "favored_job": "priest",
+    "summary": "Catatan #24 di Hutan Whispering: rahasia puncak pinus retak memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Puncak Pinus Retak. Jejak stealth mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +120 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 34,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #24",
+    "next_unlock": "lore_025"
+  },
+  {
+    "id": "lore_025",
+    "number": 25,
+    "act": 1,
+    "category": "route_wilderness",
+    "region": "Hutan Whispering",
+    "title": "Sisa Perkemahan Elven",
+    "unlocked": false,
+    "unlock_prev": "lore_024",
+    "favored_job": "warrior",
+    "summary": "Catatan #25 di Hutan Whispering: rahasia sisa perkemahan elven memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Sisa Perkemahan Elven. Jejak arcana mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +125 gold.",
+      "fail_text": "Gagal! Jebakan hutan whispering memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 34,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Relik #25",
+    "next_unlock": "lore_026"
+  },
+  {
+    "id": "lore_026",
+    "number": 26,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Mercusuar Garam Membeku",
+    "unlocked": false,
+    "unlock_prev": "lore_025",
+    "favored_job": "archer",
+    "summary": "Catatan #26 di Pesisir Garam: rahasia mercusuar garam membeku memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Mercusuar Garam Membeku. Jejak investigation mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +130 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 36,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #26",
+    "next_unlock": "lore_027"
+  },
+  {
+    "id": "lore_027",
+    "number": 27,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Dermaga Kapal Hantu",
+    "unlocked": false,
+    "unlock_prev": "lore_026",
+    "favored_job": "mage",
+    "summary": "Catatan #27 di Pesisir Garam: rahasia dermaga kapal hantu memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Dermaga Kapal Hantu. Jejak religion mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +135 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 36,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #27",
+    "next_unlock": "lore_028"
+  },
+  {
+    "id": "lore_028",
+    "number": 28,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Karang Nyanyian Siren",
+    "unlocked": false,
+    "unlock_prev": "lore_027",
+    "favored_job": "priest",
+    "summary": "Catatan #28 di Pesisir Garam: rahasia karang nyanyian siren memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Karang Nyanyian Siren. Jejak persuasion mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 13,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +140 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 36,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #28",
+    "next_unlock": "lore_029"
+  },
+  {
+    "id": "lore_029",
+    "number": 29,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Gudang Amunisi Tua",
+    "unlocked": false,
+    "unlock_prev": "lore_028",
+    "favored_job": "warrior",
+    "summary": "Catatan #29 di Pesisir Garam: rahasia gudang amunisi tua memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Gudang Amunisi Tua. Jejak athletics mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +145 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 36,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #29",
+    "next_unlock": "lore_030"
+  },
+  {
+    "id": "lore_030",
+    "number": 30,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Benteng Karang Basah",
+    "unlocked": false,
+    "unlock_prev": "lore_029",
+    "favored_job": "archer",
+    "summary": "Catatan #30 di Pesisir Garam: rahasia benteng karang basah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Benteng Karang Basah. Jejak perception mengarah pada ancaman Ruins Construct di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +150 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Ruins Construct",
+      "hp": 36,
+      "ac": 15,
+      "atk": 5,
+      "dmg": "1d8+2",
+      "xp": 55
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Relik #30",
+    "next_unlock": "lore_031"
+  },
+  {
+    "id": "lore_031",
+    "number": 31,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Pesisir Garam",
+    "title": "Kubah Bintang Pecah",
+    "unlocked": false,
+    "unlock_prev": "lore_030",
+    "favored_job": "mage",
+    "summary": "Catatan #31 di Pesisir Garam: rahasia kubah bintang pecah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kubah Bintang Pecah. Jejak stealth mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +155 gold.",
+      "fail_text": "Gagal! Jebakan pesisir garam memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 34,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #31",
+    "next_unlock": "lore_032"
+  },
+  {
+    "id": "lore_032",
+    "number": 32,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": "Koridor Cermin Terbalik",
+    "unlocked": false,
+    "unlock_prev": "lore_031",
+    "favored_job": "priest",
+    "summary": "Catatan #32 di Reruntuhan Astral: rahasia koridor cermin terbalik memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Koridor Cermin Terbalik. Jejak arcana mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +160 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 34,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #32",
+    "next_unlock": "lore_033"
+  },
+  {
+    "id": "lore_033",
+    "number": 33,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": "Perpustakaan Kertas Abu",
+    "unlocked": false,
+    "unlock_prev": "lore_032",
+    "favored_job": "warrior",
+    "summary": "Catatan #33 di Reruntuhan Astral: rahasia perpustakaan kertas abu memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Perpustakaan Kertas Abu. Jejak investigation mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +165 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 34,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #33",
+    "next_unlock": "lore_034"
+  },
+  {
+    "id": "lore_034",
+    "number": 34,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": " Ruang Timbangan Jiwa",
+    "unlocked": false,
+    "unlock_prev": "lore_033",
+    "favored_job": "archer",
+    "summary": "Catatan #34 di Reruntuhan Astral: rahasia  ruang timbangan jiwa memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di  Ruang Timbangan Jiwa. Jejak religion mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +170 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 34,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #34",
+    "next_unlock": "lore_035"
+  },
+  {
+    "id": "lore_035",
+    "number": 35,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": "Pintu Rune Tujuh",
+    "unlocked": false,
+    "unlock_prev": "lore_034",
+    "favored_job": "mage",
+    "summary": "Catatan #35 di Reruntuhan Astral: rahasia pintu rune tujuh memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Pintu Rune Tujuh. Jejak persuasion mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 14,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +175 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 34,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Relik #35",
+    "next_unlock": "lore_036"
+  },
+  {
+    "id": "lore_036",
+    "number": 36,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": "Kolam Merkuri Tenang",
+    "unlocked": false,
+    "unlock_prev": "lore_035",
+    "favored_job": "priest",
+    "summary": "Catatan #36 di Reruntuhan Astral: rahasia kolam merkuri tenang memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kolam Merkuri Tenang. Jejak athletics mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +180 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 36,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #36",
+    "next_unlock": "lore_037"
+  },
+  {
+    "id": "lore_037",
+    "number": 37,
+    "act": 2,
+    "category": "dungeon_artifact",
+    "region": "Reruntuhan Astral",
+    "title": "Patung Penjaga Buta",
+    "unlocked": false,
+    "unlock_prev": "lore_036",
+    "favored_job": "warrior",
+    "summary": "Catatan #37 di Reruntuhan Astral: rahasia patung penjaga buta memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Patung Penjaga Buta. Jejak perception mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +185 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 36,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #37",
+    "next_unlock": "lore_038"
+  },
+  {
+    "id": "lore_038",
+    "number": 38,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Reruntuhan Astral",
+    "title": "Jam Pasir Kronos",
+    "unlocked": false,
+    "unlock_prev": "lore_037",
+    "favored_job": "archer",
+    "summary": "Catatan #38 di Reruntuhan Astral: rahasia jam pasir kronos memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Jam Pasir Kronos. Jejak stealth mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +190 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 36,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #38",
+    "next_unlock": "lore_039"
+  },
+  {
+    "id": "lore_039",
+    "number": 39,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Reruntuhan Astral",
+    "title": "Relik Mahkota Besi",
+    "unlocked": false,
+    "unlock_prev": "lore_038",
+    "favored_job": "mage",
+    "summary": "Catatan #39 di Reruntuhan Astral: rahasia relik mahkota besi memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Relik Mahkota Besi. Jejak arcana mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +195 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 36,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #39",
+    "next_unlock": "lore_040"
+  },
+  {
+    "id": "lore_040",
+    "number": 40,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Reruntuhan Astral",
+    "title": "Labirin Suara Ganda",
+    "unlocked": false,
+    "unlock_prev": "lore_039",
+    "favored_job": "priest",
+    "summary": "Catatan #40 di Reruntuhan Astral: rahasia labirin suara ganda memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Labirin Suara Ganda. Jejak investigation mengarah pada ancaman Cultist Zealot di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +200 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Cultist Zealot",
+      "hp": 36,
+      "ac": 14,
+      "atk": 5,
+      "dmg": "1d6+3",
+      "xp": 50
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Relik #40",
+    "next_unlock": "lore_041"
+  },
+  {
+    "id": "lore_041",
+    "number": 41,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Reruntuhan Astral",
+    "title": "Vial Embun Astral",
+    "unlocked": false,
+    "unlock_prev": "lore_040",
+    "favored_job": "warrior",
+    "summary": "Catatan #41 di Reruntuhan Astral: rahasia vial embun astral memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Vial Embun Astral. Jejak religion mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +205 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 54,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #41",
+    "next_unlock": "lore_042"
+  },
+  {
+    "id": "lore_042",
+    "number": 42,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Reruntuhan Astral",
+    "title": "Buku Harian Arsitek",
+    "unlocked": false,
+    "unlock_prev": "lore_041",
+    "favored_job": "archer",
+    "summary": "Catatan #42 di Reruntuhan Astral: rahasia buku harian arsitek memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Buku Harian Arsitek. Jejak persuasion mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 15,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +210 gold.",
+      "fail_text": "Gagal! Jebakan reruntuhan astral memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 54,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #42",
+    "next_unlock": "lore_043"
+  },
+  {
+    "id": "lore_043",
+    "number": 43,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Puncak Obsidian",
+    "title": "Kodeks Faksi Terlarang",
+    "unlocked": false,
+    "unlock_prev": "lore_042",
+    "favored_job": "mage",
+    "summary": "Catatan #43 di Puncak Obsidian: rahasia kodeks faksi terlarang memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Kodeks Faksi Terlarang. Jejak athletics mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +215 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 54,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #43",
+    "next_unlock": "lore_044"
+  },
+  {
+    "id": "lore_044",
+    "number": 44,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Puncak Obsidian",
+    "title": "Klan Goblin Besi",
+    "unlocked": false,
+    "unlock_prev": "lore_043",
+    "favored_job": "priest",
+    "summary": "Catatan #44 di Puncak Obsidian: rahasia klan goblin besi memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Klan Goblin Besi. Jejak perception mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Perception",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +220 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 54,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #44",
+    "next_unlock": "lore_045"
+  },
+  {
+    "id": "lore_045",
+    "number": 45,
+    "act": 3,
+    "category": "bestiary_myth",
+    "region": "Puncak Obsidian",
+    "title": "Legenda Golem Garam",
+    "unlocked": false,
+    "unlock_prev": "lore_044",
+    "favored_job": "warrior",
+    "summary": "Catatan #45 di Puncak Obsidian: rahasia legenda golem garam memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Legenda Golem Garam. Jejak stealth mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Stealth",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +225 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 54,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Relik #45",
+    "next_unlock": "lore_046"
+  },
+  {
+    "id": "lore_046",
+    "number": 46,
+    "act": 3,
+    "category": "endgame_twist",
+    "region": "Puncak Obsidian",
+    "title": "Sekta Gerhana Merah",
+    "unlocked": false,
+    "unlock_prev": "lore_045",
+    "favored_job": "archer",
+    "summary": "Catatan #46 di Puncak Obsidian: rahasia sekta gerhana merah memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Sekta Gerhana Merah. Jejak arcana mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Arcana",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +230 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 56,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #46",
+    "next_unlock": "lore_047"
+  },
+  {
+    "id": "lore_047",
+    "number": 47,
+    "act": 3,
+    "category": "endgame_twist",
+    "region": "Puncak Obsidian",
+    "title": "Naga Abu Obsidian",
+    "unlocked": false,
+    "unlock_prev": "lore_046",
+    "favored_job": "mage",
+    "summary": "Catatan #47 di Puncak Obsidian: rahasia naga abu obsidian memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Naga Abu Obsidian. Jejak investigation mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Investigation",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +235 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 56,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #47",
+    "next_unlock": "lore_048"
+  },
+  {
+    "id": "lore_048",
+    "number": 48,
+    "act": 3,
+    "category": "endgame_twist",
+    "region": "Puncak Obsidian",
+    "title": "Takhta Retak Horizon",
+    "unlocked": false,
+    "unlock_prev": "lore_047",
+    "favored_job": "priest",
+    "summary": "Catatan #48 di Puncak Obsidian: rahasia takhta retak horizon memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Takhta Retak Horizon. Jejak religion mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Religion",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +240 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 56,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Loot #48",
+    "next_unlock": "lore_049"
+  },
+  {
+    "id": "lore_049",
+    "number": 49,
+    "act": 3,
+    "category": "endgame_twist",
+    "region": "Puncak Obsidian",
+    "title": "Saksi Mata Terakhir",
+    "unlocked": false,
+    "unlock_prev": "lore_048",
+    "favored_job": "warrior",
+    "summary": "Catatan #49 di Puncak Obsidian: rahasia saksi mata terakhir memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Saksi Mata Terakhir. Jejak persuasion mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Persuasion",
+      "dc": 16,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +245 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 56,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": 1,
+      "shadow": -1
+    },
+    "reward_item": "Loot #49",
+    "next_unlock": "lore_050"
+  },
+  {
+    "id": "lore_050",
+    "number": 50,
+    "act": 3,
+    "category": "endgame_twist",
+    "region": "Puncak Obsidian",
+    "title": "Fajar Setelah Gerhana",
+    "unlocked": false,
+    "unlock_prev": "lore_049",
+    "favored_job": "archer",
+    "summary": "Catatan #50 di Puncak Obsidian: rahasia fajar setelah gerhana memengaruhi keseimbangan faksi dan jalur ekspedisi solo.",
+    "narrative_hook": "Kamu tiba di Fajar Setelah Gerhana. Jejak athletics mengarah pada ancaman Obsidian Drake di balik bayangan.",
+    "skill_check": {
+      "skill": "Athletics",
+      "dc": 17,
+      "pass_text": "Berhasil! Kamu menemukan celah taktis dan mengamankan petunjuk +250 gold.",
+      "fail_text": "Gagal! Jebakan puncak obsidian memicu serangan balik."
+    },
+    "enemy": {
+      "name": "Obsidian Drake",
+      "hp": 56,
+      "ac": 16,
+      "atk": 7,
+      "dmg": "2d6+3",
+      "xp": 100
+    },
+    "faction_delta": {
+      "order": -1,
+      "shadow": 1
+    },
+    "reward_item": "Relik #50",
+    "next_unlock": null
+  }
+]

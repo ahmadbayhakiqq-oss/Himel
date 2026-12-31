@@ -1,0 +1,150 @@
+{
+  "warrior": {
+    "id": "warrior",
+    "name": "Warrior",
+    "role": "Frontliner",
+    "primary_stats": [
+      "STR",
+      "CON"
+    ],
+    "hit_die": 10,
+    "base_ac": 16,
+    "resource_name": "Stamina",
+    "resource_max": 2,
+    "rest_type": "short",
+    "stats": {
+      "STR": 16,
+      "DEX": 12,
+      "CON": 15,
+      "INT": 9,
+      "WIS": 11,
+      "CHA": 10
+    },
+    "skills": [
+      "Athletics",
+      "Intimidation"
+    ],
+    "basic_attack": {
+      "name": "Greataxe Cleave",
+      "stat": "STR",
+      "dice": "1d8",
+      "damage_type": "slashing"
+    },
+    "signature_skill": {
+      "name": "Shield Bash",
+      "cost": 1,
+      "effect": "1d6 + STR damage & stagger enemy (-2 AC next turn)"
+    }
+  },
+  "archer": {
+    "id": "archer",
+    "name": "Archer",
+    "role": "Ranged Striker",
+    "primary_stats": [
+      "DEX",
+      "WIS"
+    ],
+    "hit_die": 8,
+    "base_ac": 15,
+    "resource_name": "Focus",
+    "resource_max": 2,
+    "rest_type": "short",
+    "stats": {
+      "STR": 10,
+      "DEX": 16,
+      "CON": 13,
+      "INT": 11,
+      "WIS": 14,
+      "CHA": 10
+    },
+    "skills": [
+      "Perception",
+      "Stealth"
+    ],
+    "basic_attack": {
+      "name": "Longbow Shot",
+      "stat": "DEX",
+      "dice": "1d8",
+      "damage_type": "piercing"
+    },
+    "signature_skill": {
+      "name": "Pinning Shot",
+      "cost": 1,
+      "effect": "1d8 + DEX damage & +2 DC advantage on ambush"
+    }
+  },
+  "mage": {
+    "id": "mage",
+    "name": "Mage",
+    "role": "Arcane Controller",
+    "primary_stats": [
+      "INT",
+      "DEX"
+    ],
+    "hit_die": 6,
+    "base_ac": 12,
+    "resource_name": "Arcana Slots",
+    "resource_max": 3,
+    "rest_type": "long",
+    "stats": {
+      "STR": 8,
+      "DEX": 13,
+      "CON": 12,
+      "INT": 17,
+      "WIS": 12,
+      "CHA": 11
+    },
+    "skills": [
+      "Arcana",
+      "Investigation"
+    ],
+    "basic_attack": {
+      "name": "Ray of Frost",
+      "stat": "INT",
+      "dice": "1d8",
+      "damage_type": "cold"
+    },
+    "signature_skill": {
+      "name": "Arcane Bolt",
+      "cost": 1,
+      "effect": "2d6 + INT force damage (bypasses armor)"
+    }
+  },
+  "priest": {
+    "id": "priest",
+    "name": "Priest",
+    "role": "Support & Ward",
+    "primary_stats": [
+      "WIS",
+      "CHA"
+    ],
+    "hit_die": 8,
+    "base_ac": 15,
+    "resource_name": "Faith Slots",
+    "resource_max": 3,
+    "rest_type": "long",
+    "stats": {
+      "STR": 11,
+      "DEX": 10,
+      "CON": 14,
+      "INT": 11,
+      "WIS": 17,
+      "CHA": 14
+    },
+    "skills": [
+      "Religion",
+      "Persuasion"
+    ],
+    "basic_attack": {
+      "name": "Sacred Mace",
+      "stat": "WIS",
+      "dice": "1d6",
+      "damage_type": "radiant"
+    },
+    "signature_skill": {
+      "name": "Mending Light",
+      "cost": 1,
+      "effect": "Heal 1d8 + WIS HP & cleanse curse"
+    }
+  }
+}

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chronicles of 50 Realms — Solo D&D RPG</title>
+  <style>
+    :root {
+      --bg: #0f1218;
+      --panel: #171c26;
+      --card: #1f2634;
+      --text: #eef2f7;
+      --muted: #9aa6b8;
+      --accent: #e0a938;
+      --good: #38b778;
+      --bad: #e05252;
+      --border: #2e384b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 76px;
+    }
+    header {
+      padding: 14px 16px;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 { font-size: 16px; margin: 0; color: var(--accent); }
+    .container { max-width: 760px; margin: 0 auto; padding: 14px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    @media (min-width: 600px) { .grid-4 { grid-template-columns: repeat(4, 1fr); } }
+    button {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button.primary { background: var(--accent); color: #111; font-weight: 700; border: none; }
+    button.active-job { outline: 2px solid var(--accent); }
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .log {
+      max-height: 240px;
+      overflow-y: auto;
+      font-family: ui-monospace, monospace;
+      font-size: 12px;
+      background: var(--panel);
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .log div { margin-bottom: 6px; }
+    .nav {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: var(--panel);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px;
+      gap: 6px;
+      z-index: 20;
+    }
+    .hidden { display: none; }
+    .lore-item {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      margin-bottom: 8px;
+    }
+    .locked { opacity: 0.55; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chronicles of 50 Realms</h1>
+    <span id="hudSummary" class="pill">Lv.1 • 0 XP</span>
+  </header>
+
+  <div class="container">
+    <!-- TAB 1: PLAY -->
+    <section id="tab-play">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <div>
+            <div class="pill" id="loreMeta">Act 1 • Lore #001</div>
+            <h2 id="loreTitle" style="margin:6px 0 4px;font-size:19px;">Memuat...</h2>
+          </div>
+          <span class="pill" id="loreFav">Favored: Warrior</span>
+        </div>
+        <p id="loreHook" style="color:var(--muted);line-height:1.5;"></p>
+        <div id="enemyBox" class="pill" style="margin-bottom:10px;">Musuh: -</div>
+        <div class="grid-2">
+          <button class="primary" onclick="attemptSkillCheck()">Skill Check (D20)</button>
+          <button onclick="attackEnemy()">Serang Biasa</button>
+          <button onclick="useSignature()">Signature Skill</button>
+          <button onclick="shortOrLongRest()">Rest (Pulihkan)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+          <strong>Combat & Narrative Log</strong>
+          <div style="display:flex;gap:6px;">
+            <button onclick="prevLore()">Prev</button>
+            <button onclick="nextLore()">Next</button>
+          </div>
+        </div>
+        <div id="logBox" class="log"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CHARACTER -->
+    <section id="tab-sheet" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;">Pilih Job Dasar (4 Job)</h3>
+        <div id="jobButtons" class="grid-4" style="margin-bottom:12px;"></div>
+        <div id="sheetStats"></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Save / Backup JSON</h3>
+        <div class="grid-2">
+          <button onclick="exportSave()">Export Save JSON</button>
+          <button onclick="resetSave()">Reset Campaign</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CODEX 50 -->
+    <section id="tab-codex" class="hidden">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h3 style="margin:0;">Lore Codex (50 Entri)</h3>
+          <span id="codexProgress" class="pill">1 / 50 Unlocked</span>
+        </div>
+        <div id="codexList" style="margin-top:10px;"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: DICE -->
+    <section id="tab-dice" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;">Polyhedral Dice Roller</h3>
+        <div class="grid-4">
+          <button onclick="rollPoly(4)">Roll D4</button>
+          <button onclick="rollPoly(6)">Roll D6</button>
+          <button onclick="rollPoly(8)">Roll D8</button>
+          <button onclick="rollPoly(10)">Roll D10</button>
+          <button onclick="rollPoly(12)">Roll D12</button>
+          <button class="primary" onclick="rollPoly(20)">Roll D20</button>
+          <button onclick="rollPoly(100)">Roll D100</button>
+          <button onclick="rollAdvantage()">D20 Adv</button>
+        </div>
+        <div id="diceResult" style="margin-top:14px;font-size:20px;font-weight:700;color:var(--accent);">Siap lempar dadu.</div>
+      </div>
+    </section>
+  </div>
+
+  <nav class="nav">
+    <button onclick="switchTab('play')">Play</button>
+    <button onclick="switchTab('sheet')">Job/Sheet</button>
+    <button onclick="switchTab('codex')">Codex 50</button>
+    <button onclick="switchTab('dice')">Dice</button>
+  </nav>
+
+  <script>
+    const STORAGE_KEY = "chronicles_50_save_v1";
+    let JOBS = {};
+    let LORE = [];
+    let state = {
+      jobId: "warrior",
+      level: 1,
+      xp: 0,
+      hp: 18,
+      maxHp: 18,
+      resource: 2,
+      gold: 25,
+      currentLoreIdx: 0,
+      unlockedIds: ["lore_001"],
+      inventory: ["Healing Potion"],
+      factions: { order: 0, shadow: 0 },
+      enemyHp: 14
+    };
+
+    function mod(score) { return Math.floor((score - 10) / 2); }
+    function rollDie(sides) { return Math.floor(Math.random() * sides) + 1; }
+    function parseDice(expr) {
+      const m = expr.match(/(\d+)d(\d+)([+-]\d+)?/);
+      if (!m) return 4;
+      const count = +m[1], sides = +m[2], bonus = +(m[3] || 0);
+      let total = bonus;
+      for (let i = 0; i < count; i++) total += rollDie(sides);
+      return Math.max(1, total);
+    }
+    function log(msg) {
+      const el = document.getElementById("logBox");
+      const d = document.createElement("div");
+      d.textContent = `[${new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'})}] ${msg}`;
+      el.prepend(d);
+    }
+    function save() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+
+    async function init() {
+      const [jRes, lRes] = await Promise.all([fetch("jobs.json"), fetch("lore_50.json")]);
+      JOBS = await jRes.json();
+      LORE = await lRes.json();
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        try { state = { ...state, ...JSON.parse(raw) }; } catch(e) {}
+      } else {
+        applyJobDefaults(state.jobId, false);
+      }
+      syncEnemyHp();
+      renderAll();
+      log("Campaign dimulai. Pilih aksi atau cek tab Job/Sheet.");
+    }
+
+    function applyJobDefaults(jobId, announce = true) {
+      const job = JOBS[jobId];
+      if (!job) return;
+      state.jobId = jobId;
+      state.maxHp = job.hit_die + mod(job.stats.CON) + 6 + (state.level - 1) * 4;
+      state.hp = state.maxHp;
+      state.resource = job.resource_max;
+      if (announce) log(`Job diganti ke ${job.name}. HP & resource diperbarui.`);
+      save();
+      renderAll();
+    }
+
+    function currentLore() { return LORE[state.currentLoreIdx] || LORE[0]; }
+    function syncEnemyHp() {
+      const l = currentLore();
+      if (l && typeof state.enemyHp !== "number") state.enemyHp = l.enemy.hp;
+    }
+
+    function unlockNext() {
+      const l = currentLore();
+      if (l.next_unlock && !state.unlockedIds.includes(l.next_unlock)) {
+        state.unlockedIds.push(l.next_unlock);
+        log(`Lore baru terbuka: ${l.next_unlock}`);
+      }
+    }
+
+    function gainXp(amount) {
+      state.xp += amount;
+      const needed = state.level * 100;
+      if (state.xp >= needed) {
+        state.level += 1;
+        state.maxHp += 5;
+        state.hp = state.maxHp;
+        log(`LEVEL UP! Sekarang Level ${state.level}.`);
+      }
+    }
+
+    function attemptSkillCheck() {
+      const l = currentLore();
+      const job = JOBS[state.jobId];
+      const primaryStat = job.primary_stats[0];
+      const bonus = mod(job.stats[primaryStat]) + (job.id === l.favored_job ? 2 : 0);
+      const d20 = rollDie(20);
+      const total = d20 + bonus;
+      if (total >= l.skill_check.dc) {
+        log(`Check ${l.skill_check.skill}: D20(${d20})+${bonus}=${total} vs DC ${l.skill_check.dc} -> ${l.skill_check.pass_text}`);
+        state.gold += l.number * 5;
+        gainXp(25);
+        unlockNext();
+      } else {
+        const dmg = rollDie(6);
+        state.hp = Math.max(1, state.hp - dmg);
+        log(`Check ${l.skill_check.skill}: D20(${d20})+${bonus}=${total} vs DC ${l.skill_check.dc} -> Gagal! Terima ${dmg} dmg.`);
+      }
+      save(); renderAll();
+    }
+
+    function attackEnemy() {
+      const l = currentLore();
+      const job = JOBS[state.jobId];
+      const d20 = rollDie(20);
+      const hitMod = mod(job.stats[job.basic_attack.stat]) + state.level + 1;
+      if (d20 + hitMod >= l.enemy.ac) {
+        const dmg = parseDice(job.basic_attack.dice) + mod(job.stats[job.basic_attack.stat]);
+        state.enemyHp -= dmg;
+        log(`${job.basic_attack.name} kena! (${d20}+${hitMod}) -> ${dmg} ${job.basic_attack.damage_type} dmg ke ${l.enemy.name}.`);
+        checkEnemyDefeated();
+      } else {
+        log(`${job.basic_attack.name} meleset (${d20}+${hitMod} vs AC ${l.enemy.ac}).`);
+      }
+      enemyCounter();
+      save(); renderAll();
+    }
+
+    function useSignature() {
+      const job = JOBS[state.jobId];
+      if (state.resource <= 0) { log(`${job.resource_name} habis! Lakukan Rest.`); return; }
+      state.resource -= 1;
+      if (job.id === "priest") {
+        const heal = rollDie(8) + mod(job.stats.WIS);
+        state.hp = Math.min(state.maxHp, state.hp + heal);
+        log(`Mending Light memulihkan ${heal} HP!`);
+      } else {
+        const dmg = rollDie(8) + mod(job.stats[job.primary_stats[0]]) + 3;
+        state.enemyHp -= dmg;
+        log(`${job.signature_skill.name} menghantam ${dmg} dmg!`);
+        checkEnemyDefeated();
+      }
+      save(); renderAll();
+    }
+
+    function checkEnemyDefeated() {
+      const l = currentLore();
+      if (state.enemyHp <= 0) {
+        log(`${l.enemy.name} tumbang! Dapat +${l.enemy.xp} XP & ${l.reward_item}.`);
+        gainXp(l.enemy.xp);
+        state.inventory.push(l.reward_item);
+        unlockNext();
+        state.enemyHp = l.enemy.hp;
+      }
+    }
+
+    function enemyCounter() {
+      const l = currentLore();
+      if (state.enemyHp <= 0) return;
+      const dmg = parseDice(l.enemy.dmg);
+      state.hp = Math.max(1, state.hp - dmg);
+      log(`${l.enemy.name} membalas ${dmg} dmg.`);
+    }
+
+    function shortOrLongRest() {
+      const job = JOBS[state.jobId];
+      state.hp = Math.min(state.maxHp, state.hp + Math.ceil(state.maxHp * 0.5));
+      state.resource = job.resource_max;
+      log(`Rest selesai. HP=${state.hp}/${state.maxHp}, ${job.resource_name}=${state.resource}.`);
+      save(); renderAll();
+    }
+
+    function prevLore() {
+      if (state.currentLoreIdx > 0) {
+        state.currentLoreIdx--;
+        state.enemyHp = currentLore().enemy.hp;
+        save(); renderAll();
+      }
+    }
+    function nextLore() {
+      const nextIdx = state.currentLoreIdx + 1;
+      if (nextIdx < LORE.length && state.unlockedIds.includes(LORE[nextIdx].id)) {
+        state.currentLoreIdx = nextIdx;
+        state.enemyHp = currentLore().enemy.hp;
+        save(); renderAll();
+      } else {
+        log("Lore berikutnya masih terkunci. Selesaikan check atau kalahkan musuh.");
+      }
+    }
+
+    function rollPoly(sides) {
+      const r = rollDie(sides);
+      document.getElementById("diceResult").textContent = `D${sides} -> ${r}`;
+    }
+    function rollAdvantage() {
+      const a = rollDie(20), b = rollDie(20);
+      document.getElementById("diceResult").textContent = `Adv D20: [${a}, ${b}] -> ${Math.max(a,b)}`;
+    }
+
+    function switchTab(name) {
+      ["play","sheet","codex","dice"].forEach(t => {
+        document.getElementById("tab-" + t).classList.toggle("hidden", t !== name);
+      });
+    }
+
+    function exportSave() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "chronicles_50_save.json";
+      a.click();
+    }
+    function resetSave() {
+      localStorage.removeItem(STORAGE_KEY);
+      location.reload();
+    }
+
+    function renderAll() {
+      const l = currentLore();
+      const job = JOBS[state.jobId];
+      document.getElementById("hudSummary").textContent =
+        `Lv.${state.level} • ${job.name} • HP ${state.hp}/${state.maxHp} • ${state.gold}g`;
+      document.getElementById("loreMeta").textContent = `Act ${l.act} • ${l.region} • #${String(l.number).padStart(3,"0")}`;
+      document.getElementById("loreTitle").textContent = l.title;
+      document.getElementById("loreFav").textContent = `Favored: ${l.favored_job.toUpperCase()}`;
+      document.getElementById("loreHook").textContent = `${l.narrative_hook} (Check: ${l.skill_check.skill} DC ${l.skill_check.dc})`;
+      document.getElementById("enemyBox").textContent = `Musuh: ${l.enemy.name} (HP ${Math.max(0,state.enemyHp)}/${l.enemy.hp} • AC ${l.enemy.ac})`;
+
+      // Job buttons
+      const jb = document.getElementById("jobButtons");
+      jb.innerHTML = "";
+      Object.values(JOBS).forEach(j => {
+        const btn = document.createElement("button");
+        btn.textContent = j.name;
+        if (j.id === state.jobId) btn.className = "active-job";
+        btn.onclick = () => applyJobDefaults(j.id);
+        jb.appendChild(btn);
+      });
+
+      document.getElementById("sheetStats").innerHTML = `
+        <p><strong>Role:</strong> ${job.role} | <strong>${job.resource_name}:</strong> ${state.resource}/${job.resource_max}</p>
+        <p><strong>Stats:</strong> ${Object.entries(job.stats).map(([k,v]) => `${k} ${v} (${mod(v)>=0?'+':''}${mod(v)})`).join(" • ")}</p>
+        <p><strong>Inventory (${state.inventory.length}):</strong> ${state.inventory.slice(-6).join(", ")}</p>
+      `;
+
+      // Codex
+      document.getElementById("codexProgress").textContent = `${state.unlockedIds.length} / ${LORE.length} Unlocked`;
+      const cl = document.getElementById("codexList");
+      cl.innerHTML = "";
+      LORE.forEach((entry, idx) => {
+        const unlocked = state.unlockedIds.includes(entry.id);
+        const div = document.createElement("div");
+        div.className = "lore-item" + (unlocked ? "" : " locked");
+        div.innerHTML = `<strong>#${String(entry.number).padStart(3,"0")} ${unlocked ? entry.title : "???"}</strong>
+          <div style="font-size:12px;color:var(--muted);">${unlocked ? entry.summary : "Terkunci"}</div>`;
+        if (unlocked) {
+          div.style.cursor = "pointer";
+          div.onclick = () => {
+            state.currentLoreIdx = idx;
+            state.enemyHp = entry.enemy.hp;
+            save(); renderAll(); switchTab("play");
+          };
+        }
+        cl.appendChild(div);
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
